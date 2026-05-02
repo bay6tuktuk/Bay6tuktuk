@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bay6 Tuk Tuk | Arugambay & Pottuvil</title>
+    <style>
+        :root {
+            --primary: #f39c12; /* Tuk Tuk Yellow */
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+            --whatsapp: #25D366;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; line-height: 1.6; color: var(--dark); background-color: #fcfcfc; }
+        header { background: var(--dark); color: white; padding: 60px 20px; text-align: center; }
+        header h1 { margin: 0; color: var(--primary); font-size: 3rem; letter-spacing: 2px; }
+        
+        .container { max-width: 800px; margin: auto; padding: 20px; }
+        
+        .service-card { 
+            background: white; 
+            border-left: 5px solid var(--primary); 
+            margin-bottom: 20px; 
+            padding: 20px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-radius: 0 8px 8px 0;
+        }
+        .service-card h3 { margin-top: 0; color: var(--dark); border-bottom: 1px solid #eee; padding-bottom: 10px; }
+
+        .cta-button { 
+            display: block; 
+            background: var(--whatsapp); 
+            color: white; 
+            text-align: center; 
+            padding: 18px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            border-radius: 50px; 
+            font-size: 1.3rem;
+            margin: 30px 0;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s;
+        }
+        .cta-button:hover { transform: scale(1.02); }
+        
+        .contact-info {
+            background: var(--light);
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+        .phone-link { color: var(--dark); text-decoration: none; font-size: 1.5rem; font-weight: bold; }
+
+        footer { text-align: center; padding: 40px; font-size: 0.9rem; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BAY6 TUK TUK</h1>
+    <p>Professional Transport & Safaris in Arugambay</p>
+</header>
+
+<div class="container">
+    <!-- This button opens WhatsApp automatically -->
+    <a href="https://wa.me/94756116624" class="cta-button">Book via WhatsApp</a>
+
+    <h2>Our Local Services</h2>
+    
+    <div class="service-card">
+        <h3>Surf Point Drops</h3>
+        <p>Reliable transport to Main Point, Whiskey Point, Peanut Farm, and Elephant Rock. Plenty of space for your surfboards.</p>
+    </div>
+
+    <div class="service-card">
+        <h3>Lagoon & Wildlife Safaris</h3>
+        <p>Guided tours to Pottuvil Lagoon and surrounding areas. Experience the local wildlife and beautiful scenery.</p>
+    </div>
+
+    <div class="service-card">
+        <h3>Self-Drive Rentals</h3>
+        <p>Daily and weekly Tuk Tuk rentals for those who want to explore the coast at their own pace.</p>
+    </div>
+
+    <div class="service-card">
+        <h3>Local Daily Rides</h3>
+        <p>Available 24/7 for hotel transfers, restaurant visits, and market trips around Pottuvil and Arugambay.</p>
+    </div>
+
+    <div class="contact-info">
+        <h2>Contact Us Directly</h2>
+        <p>Call or WhatsApp anytime:</p>
+        <a href="tel:+94756116624" class="phone-link">+94 75 611 6624</a>
+        <p>Location: Pottuvil / Arugambay</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Bay6 Tuk Tuk</p>
+    <p>Service available in English, Tamil, and Sinhala</p>
+</footer>
+
+</body>
+</html>
